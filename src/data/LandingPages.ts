@@ -6,6 +6,7 @@ import Sunnyside from "../assets/images/Sunnyside.png";
 import DesignPortfolio from "../assets/images/Design Portfolio.png";
 import Marker from "../assets/images/Marker.png";
 import TechBook from "../assets/images/Tech Book.png";
+import Adamkeyes from "../assets/images/AdamKeyes.png";
 
 export const landingPages = [
 	{
@@ -74,10 +75,10 @@ export const landingPages = [
 	},
 	{
 		id: 9,
-		src: Bookmark,
-		title: "Bookmark Landing Page",
-		srcDemo: "https://jojo25011990.github.io/Fylo-dark-landing-page/",
-		srcCode: "https://github.com/Jojo25011990/Fylo-dark-landing-page",
-		description: "Vite, React, TypeScript, GSAP, TailwindCSS",
+		src: Adamkeyes,
+		title: "Adam Keyes Portfolio",
+		srcDemo: "https://jojo25011990.github.io/single-page-portfolio-ak/",
+		srcCode: "https://github.com/Jojo25011990/single-page-portfolio-ak",
+		description: "Vite, React, TypeScript, TailwindCSS",
 	},
 ];
